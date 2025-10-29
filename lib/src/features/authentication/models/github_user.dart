@@ -16,7 +16,7 @@ class GithubUser {
   factory GithubUser.fromJson(Map<String, dynamic> json) {
     return GithubUser(
       login: json['login'] ?? '',
-      name: json['name'] ?? 'No name',
+      name: json['name'] ?? json['login'] ?? 'Unknown User',
       bio: json['bio'] ?? 'No bio available',
       publicRepos: json['public_repos'] ?? 0,
       avatarUrl: json['avatar_url'] ?? '',

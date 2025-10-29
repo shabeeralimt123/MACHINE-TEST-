@@ -25,7 +25,7 @@ class UserDetailsScreen extends StatelessWidget {
             ),
             const SizedBox(height: 20),
             Text(
-              'Name: ${user.name}',
+              'Name: ${user.login}',
               style: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 10),
